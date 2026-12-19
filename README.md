@@ -42,7 +42,7 @@ calories than normal products **in the same category**?
 8. New column `light` = 1 if the name contains light, lekki/lekka, zero, fit, protein, białko, low, keto, bez cukru, bez dodatku cukru or " 0%".
 9. New column `nutri_good` = 1 for Nutri-Score A/B, 0 for D/E, missing for C and unknown (used only in model 2).
 
-After cleaning: TODO rows (the website shows the number).
+After cleaning: 378 rows (the website shows the number).
 
 ## Files
 
@@ -59,9 +59,9 @@ Run locally: `pip install -r requirements.txt`, then `streamlit run app.py`.
 
 ## Who did what
 
-- TODO (EGE): data download and cleaning (`tools.py`)
-- TODO (ARDA): charts and statistical tests (sections 2–3)
-- TODO (DORUKAN): models, Keras notebook, "try it yourself" (sections 4–5)
+- EGE: data download and cleaning (`tools.py`)
+- ARDA: charts and statistical tests (sections 2–3)
+- DORUKAN: models, Keras notebook, "try it yourself" (sections 4–5)
 
 ## H. Is our result real?
 
