@@ -198,7 +198,7 @@ if results_file.exists():
     col2.metric(f"{keras_results['sklearn_model']}: {metric}", f"{keras_results['sklearn_score']:.2f}")
     st.caption(f"Network: {keras_results['network']} · {keras_results['epochs']} epochs · trained in keras_part.ipynb")
     st.image("results/keras_learning_curve.png")
-    st.markdown("**Yes, the network won:** about 96% accuracy vs 90% for the logistic regression. **No overfitting:** the validation loss keeps going down together with the training loss and never goes back up.")
+    st.markdown("**Yes, the network won:** 97% accuracy vs 90% for the logistic regression. **No overfitting:** the validation loss keeps going down together with the training loss and never goes back up.")
 else:
     st.warning("No Keras results yet: run keras_part.ipynb - it saves results/keras_results.json and the learning curve.")
 
