@@ -10,7 +10,7 @@ Final project · Introduction to Python and Machine Learning · Topic 13
 **Question:** what makes food high in calories, and do "light / fit / protein / zero" products really have fewer
 calories than normal products **in the same category**?
 
-**Hypothesis (written on TODO date, before the analysis):**
+**Hypothesis (written on 19.12.2026, before the analysis):**
 1. "Light" products have fewer kcal than normal products of the same kind, but the difference is not the same in every category.
 2. Fat is the main reason for high kcal: a linear regression should find about 9 kcal per gram of fat and about 4 kcal per gram of carbohydrates and protein.
 3. The nutrition table alone (fat, sugar, salt...) is enough to guess whether a product has Nutri-Score A/B or D/E.
